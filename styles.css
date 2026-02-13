@@ -1,43 +1,5 @@
-:root{
-    --brand-font: 'Plus Jakarta Sans', 'Noto Sans', Arial, sans-serif;
-}
-*{box-sizing:border-box}
-
-.summary-card{border-left:4px solid #28a745}
-.card{border-radius:10px; background-color:#ddbf95 !important}
-#balanceChart{max-width:100%}
-
-/* Transactions */
-.table td, .table th{vertical-align:middle}
-.text-success-amount{color:#198754}
-.text-expense-amount{color:#dc3545}
-
-@media (max-width:576px){
-    h3{font-size:1.25rem}
-}
 body {
   background-color: rgb(241, 219, 184) !important;
-}
-
-/* Section blend to subtly match the page background */
-:root {
-  --accent: #c8ac84;
-  --home-bg-url: url("./images/home-bg.jpg");
-}
-/* Homepage background (apply class "home" to the <body> on the homepage) */
-body.home {
-  background-image: var(--home-bg-url);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed;
-  transition: background-image 0.3s ease-in-out;
-}
-.section-blend {
-  background: linear-gradient(180deg, rgba(200,172,132,0.10), rgba(255,255,255,0.02));
-  border-radius: 12px;
-  padding-top: 2rem;
-  padding-bottom: 2rem;
 }
 
 /* Header Styling */
@@ -51,11 +13,6 @@ header {
 .navbar {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
   backdrop-filter: blur(10px);
-}
-
-.navbar-brand {
-  color: #1a1a1a !important;
-  transition: opacity 0.3s ease;
 }
 
 .navbar-brand:hover {
@@ -102,6 +59,56 @@ header {
   box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25);
 }
 
+.summary-card{border-left:4px solid #28a745}
+.card{border-radius:10px; background-color:#ddbf95 !important}
+#balanceChart{max-width:100%}
+
+/* Transactions */
+.table td, .table th{vertical-align:middle}
+.text-success-amount{color:#198754}
+.text-expense-amount{color:#dc3545}
+
+@media (max-width:576px){
+    h3{font-size:1.25rem}
+}
+
+/* Section blend to subtly match the page background */
+:root {
+  --accent: #c8ac84;
+  --home-bg-url: url("./images/home-bg.jpg");
+}
+/* Homepage background (apply class "home" to the <body> on the homepage) */
+body.home {
+  background-image: var(--home-bg-url);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  transition: background-image 0.3s ease-in-out;
+}
+.section-blend {
+  background: linear-gradient(180deg, rgba(200,172,132,0.10), rgba(255,255,255,0.02));
+  border-radius: 12px;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: #ddbf95;
+  color: #1b1b1b;
+  border: none !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, padding 0.25s ease;
+  padding: 2rem 1.5rem; /* larger horizontal padding to visually stretch cards */
+}
+
+.feature-card:hover { transform: translateY(-6px); box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12); }
+
+@media (max-width: 576px) {
+  .feature-card { padding: 1rem; }
+}
+
 /* Authentication pages */
 :root {
   --navy: #0b2a4a;
@@ -112,7 +119,7 @@ header {
 .auth-bg {
   min-height: calc(100vh - 120px);
   background: radial-gradient(1200px 400px at 10% 10%, rgba(11,42,74,0.06), transparent 15%),
-              radial-gradient(800px 300px at 90% 90%, rgba(212,179,90,0.05), transparent 12%);
+  radial-gradient(800px 300px at 90% 90%, rgba(212,179,90,0.05), transparent 12%);
 }
 
 .auth-card {
@@ -144,38 +151,3 @@ header {
   .auth-bg { padding: 2rem 0; }
 }
 
-/* Feature Cards */
-.feature-card {
-  background: #ddbf95;
-  color: #1b1b1b;
-  border: none !important;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, padding 0.25s ease;
-  padding: 2rem 1.5rem; /* larger horizontal padding to visually stretch cards */
-}
-.feature-card h3 { color: #0f2b10; }
-.feature-card p { color: rgba(0, 0, 0, 0.75); }
-.feature-card:hover { transform: translateY(-6px); box-shadow: 0 14px 36px rgba(0, 0, 0, 0.12); }
-@media (prefers-color-scheme: dark) {
-  .feature-card { filter: brightness(0.95); }
-}
-@media (max-width: 576px) {
-  .feature-card { padding: 1rem; }
-}
-
-/* Mobile Responsiveness */
-@media (max-width: 992px) {
-  .navbar-collapse {
-    margin-top: 1rem;
-  }
-
-  .navbar .nav-link {
-    padding: 10px 8px !important;
-  }
-
-  .navbar .btn-success {
-    width: 100%;
-    margin-top: 0.5rem;
-    margin-left: 0 !important;
-  }
-}
